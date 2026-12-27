@@ -1,0 +1,17 @@
+Timeline Wayback — local geographic data
+
+Nearby city estimates © GeoNames contributors
+https://www.geonames.org/
+https://download.geonames.org/export/dump/cities15000.zip
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+cities.json selects city names, populations and coordinates rounded to four decimal places. It excludes PPLX, PPLH and PPLQ entries. Proximity estimates may differ from municipal boundaries.
+
+India overview outline from DataMeet Maps, Country, india-composite.geojson
+https://github.com/datameet/maps/tree/master/Country
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+india.geojson simplifies the community outline at approximately 500 m. It is for orientation only.
+
+Administrative areas from Natural Earth, public domain
+https://www.naturalearthdata.com/
+states.geojson uses simplified geometry.
